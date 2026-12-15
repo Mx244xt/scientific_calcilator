@@ -49,6 +49,9 @@
   },
   "private": true,
   "overrides": {
+    "@react-native/jest-preset": {
+      "babel-jest": "^30.0.0"
+    },
     "@expo/fingerprint": {
       "minimatch": "^11.0.1"
     },
